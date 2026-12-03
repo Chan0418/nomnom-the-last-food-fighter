@@ -9,11 +9,3 @@ Third-party artwork, fonts, and music
 The assets retain their respective copyright and license terms.
 See the asset credits in README.md for creators, source links, and
 license information for individual assets.
-
-JDSherbert sound effects
-Copyright © 2025 JDSherbert. All rights reserved.
-The JDSherbert Asset License permits use and modification in free or
-commercial projects, and distribution as part of a finished project.
-Visible credit is required. Redistribution of raw files, including
-modified versions, is prohibited. AI training requires written permission.
-https://jdsherbert.itch.io/pixel-game-essentials-sfx-pack
